@@ -1,0 +1,1 @@
+ALTER TABLE monitors MODIFY priority INT NOT NULL DEFAULT 1;
